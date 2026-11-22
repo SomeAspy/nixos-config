@@ -1,5 +1,8 @@
-{ inputs, lib, ... }:
-
+{
+  inputs,
+  lib,
+  ...
+}:
 {
   home-manager = {
     extraSpecialArgs = { inherit inputs; };
@@ -21,12 +24,10 @@
           inputs.pear-desktop-nix.homeManagerModules.default
           inputs.nixcord.homeModules.nixcord
         ];
-
       };
       "root" = {
         # Force home manager to apply global programs to root
       };
     };
-
   };
 }

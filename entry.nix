@@ -1,6 +1,4 @@
-{ lib, ... }:
-
-{
+{ lib, ... }: {
   imports = lib.fileset.toList (
     lib.fileset.intersection (lib.fileset.unions [
       ./modules

@@ -1,7 +1,9 @@
+{ inputs, ... }:
 {
   nix = {
+    nixPath = [ "nixpkgs=${inputs.nixpkgs}" ];
     settings = {
-
+      abort-on-warn = true;
       auto-optimise-store = true;
       experimental-features = [
         "nix-command"

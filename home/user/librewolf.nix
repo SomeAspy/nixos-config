@@ -1,5 +1,4 @@
-{ pkgs, ... }:
-{
+{ pkgs, ... }: {
   programs.librewolf = {
     enable = true;
     package = pkgs.librewolf-bin;
@@ -25,7 +24,7 @@
       settings = {
         # Stuff to give extensions cloud sync
         "services.sync.engine.addons" = true;
-        "services.sync.engine.prefs" = true;
+        "services.sync.engine.prefs" = false;
         "webextensions.storage.sync.enabled" = true;
         "webextensions.storage.sync.serverURL" = "https://sync.main.fx.services.mozilla.com/v1/";
 
@@ -53,8 +52,6 @@
         "identity.fxaccounts.enabled" = true;
         "signon.rememberSignons" = false; # Bitwarden
         "dom.security.https_only_mode" = true;
-        # Yeah yeah google is anti privacy but there is a line I draw between convenience and privacy and DuckDuckGo is shit.
-        "browser.search.defaultenginename" = "dunkirkDuckbangs";
         "browser.startup.homepage" = "about:home";
         "browser.startup.page" = 1;
         "browser.newtabpage.activity-stream.feeds.topsites" = false;
@@ -68,6 +65,7 @@
         "browser.sessionstore.resume_from_crash" = false; # Annoying
       };
       search = {
+        # Yeah yeah google is anti privacy but there is a line I draw between convenience and privacy and DuckDuckGo is shit.
         force = true;
         default = "dunkirkDuckbangs";
         privateDefault = "ddg";

@@ -1,5 +1,8 @@
-{ pkgs, osConfig, ... }:
-
+{
+  pkgs,
+  osConfig,
+  ...
+}:
 let
   iniFormat = pkgs.formats.ini { };
   seafileClientConfig = {
@@ -7,7 +10,6 @@ let
     Settings.computerName = osConfig.networking.hostName;
     UsedServerAddresses.main = "https://files.aspy.dev";
   };
-
 in
 {
   home.packages = with pkgs; [

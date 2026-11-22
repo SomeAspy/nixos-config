@@ -1,5 +1,4 @@
-{ pkgs, ... }:
-{
+{ pkgs, ... }: {
   hardware.graphics = {
     enable = true;
     # Allegedly, graphics just works.
@@ -20,5 +19,4 @@
       vintagestory
     ];
   };
-
 }

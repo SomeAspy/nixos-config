@@ -1,5 +1,6 @@
 {
   programs.plasma = {
+    overrideConfig = true;
     enable = true;
     workspace = {
       colorScheme = "BreezeDark";
@@ -14,5 +15,4 @@
       "plasmaparc"."General"."VolumeStep" = 1;
     };
   };
-
 }

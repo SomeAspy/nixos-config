@@ -1,6 +1,6 @@
-{ pkgs, ... }:
-
-{
+{ pkgs, ... }: {
+  systemd.user.sessionVariables.SSH_AUTH_SOCK = "$XDG_RUNTIME_DIR/rbw/ssh-agent-socket";
+  home.sessionVariables.SSH_AUTH_SOCK = "$XDG_RUNTIME_DIR/rbw/ssh-agent-socket";
   home.packages = with pkgs; [
     syncplay
     rbw # Root doesn't need access to my personal keys
@@ -28,8 +28,9 @@
     clang-tools
     clang
     platformio
+    nixfmt
   ];
-  programs ={
+  programs = {
     direnv.enable = true;
   };
 }

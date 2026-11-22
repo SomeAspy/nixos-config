@@ -1,4 +1,8 @@
-{ config, pkgs, ... }:
+{
+  config,
+  pkgs,
+  ...
+}:
 {
   home = {
     packages = [ pkgs.beeper ];
@@ -9,6 +13,5 @@
         desktop_api_disabled = true; # Disable beepers MCP agent server
       };
     };
-
   };
 }

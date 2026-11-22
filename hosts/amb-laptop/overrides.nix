@@ -1,5 +1,4 @@
-{ pkgs, ... }:
-{
+{ pkgs, ... }: {
   hardware.graphics = {
     enable = true;
     extraPackages = with pkgs; [
@@ -30,17 +29,6 @@
             powerProfile = "balanced";
           };
         };
-      };
-    };
-  };
-  services = {
-    # KDE will ignore this ffs
-    libinput = {
-      enable = true;
-      touchpad = {
-        tapping = false;
-        clickMethod = "clickfinger";
-        naturalScrolling = true;
       };
     };
   };

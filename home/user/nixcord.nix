@@ -23,7 +23,6 @@
     config = {
       useQuickCss = false;
       plugins = {
-
         # Client optimizations
         crashHandler.enable = true;
         noDevtoolsWarning.enable = true;

@@ -40,7 +40,7 @@
         }
       }
     },
-    "JavaScript React": {
+    "JSX": {
       "formatter": {
         "language_server": {
           "name": "biome"
@@ -54,7 +54,7 @@
         }
       }
     },
-    "TypeScript React": {
+    "TSX": {
       "formatter": {
         "language_server": {
           "name": "biome"
@@ -68,10 +68,23 @@
         }
       }
     },
+    "JSONC": {
+      "formatter": {
+        "language_server": {
+          "name": "biome"
+        }
+      }
+    },
     "Nix": {
       "language_servers": [
-        "nixd"
-      ]
+        "nixd",
+        "!nil"
+      ],
+      "formatter": {
+        "external": {
+          "command": "nixfmt"
+        }
+      }
     }
   },
   "lsp": {
@@ -80,11 +93,7 @@
         "require_config_file": true
       }
     },
-    "nixd": {
-      "binary": {
-        "path": "nixd"
-      }
-    },
+    "nixd": {},
     "clangd": {
       "binary": {
         "arguments": [
@@ -102,30 +111,37 @@
   "restore_on_startup": "last_session",
   "redact_private_values": false,
   "project_panel": {
+    "folder_indicator": "icon",
     "indent_guides": {
       "show": "always"
     },
     "entry_spacing": "standard",
     "hide_gitignore": false,
     "dock": "left",
-    "file_icons": true,
-    "folder_icons": true
+    "file_icons": true
   },
   "icon_theme": "VSCode Icons for Zed (Dark Official Icons)",
   "ui_font_size": 14,
   "buffer_font_size": 14.0,
   "theme": "Ayu Dark",
-  "auto_install_extensions": {
-    "nix": true,
-    "d2": true
-  },
   "title_bar": {
     "show_sign_in": false
   },
   "collaboration_panel": {
     "button": false
   },
+  "chat_panel": {
+    "button": "never"
+  },
+  "agent": {
+    "button": false
+  },
   "outline_panel": {
     "button": false
+  },
+  "auto_install_extensions": {
+    "biome": true,
+    "d2": true,
+    "nix": true
   }
 }

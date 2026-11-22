@@ -17,7 +17,6 @@
         "sd_mod"
       ];
       kernelModules = [ "xe" ];
-
     };
     extraModulePackages = [ ];
     kernelModules = [ "kvm-intel" ];

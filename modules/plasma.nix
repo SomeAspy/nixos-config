@@ -1,5 +1,4 @@
-{ pkgs, ... }:
-{
+{ pkgs, ... }: {
   # unlock kwallet at login
   security.pam.services.ly = {
     enableKwallet = true;

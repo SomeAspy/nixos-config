@@ -27,12 +27,6 @@
         switch tab = ctrl + tab
         Run any package = nix-shell -p [pkgname]
         "
-
-
-        # RBW SSH agent
-        if type -q rbw
-          set -gx SSH_AUTH_SOCK "$XDG_RUNTIME_DIR/rbw/ssh-agent-socket"
-        end
       '';
     };
   };

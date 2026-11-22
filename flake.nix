@@ -32,7 +32,6 @@
       addHost =
         hostname:
         inputs.nixpkgs.lib.nixosSystem {
-          system = "x86_64-linux";
           specialArgs = { inherit inputs; };
           modules = [
             ./entry.nix
@@ -43,7 +42,6 @@
             inputs.lanzaboote.nixosModules.lanzaboote
           ];
         };
-
     in
     {
       nixosConfigurations = {
