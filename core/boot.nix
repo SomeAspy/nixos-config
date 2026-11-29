@@ -19,6 +19,7 @@
     loader = {
       systemd-boot.enable = lib.mkForce false; # Lanzaboote
       efi.canTouchEfiVariables = true;
+      timeout = 0; # Surely I will not regret this when I have a problem
     };
     lanzaboote = {
       enable = true;
@@ -35,9 +36,9 @@
         pcrs = [
           # https://uapi-group.org/specifications/specs/linux_tpm_pcr_registry/
           0 # Firmware Integrity
-          1 # Core Hardware Integrity
-          2 # Additional Firmware Integrity
-          3 # Additional Hardware Integrity
+          #1 # Core Hardware Integrity
+          #2 # Additional Firmware Integrity
+          #3 # Additional Hardware Integrity
           4 # Bootloader Integrity
           7 # Secure Boot Integrity
         ];

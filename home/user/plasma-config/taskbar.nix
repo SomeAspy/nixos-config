@@ -8,7 +8,21 @@
       {
         widgets = [
           "org.kde.plasma.kickoff"
-          "org.kde.plasma.icontasks"
+          {
+            iconTasks = {
+              launchers = [
+                "applications:systemsettings.desktop"
+                "applications:pcmanfm-qt.desktop"
+                "applications:librewolf.desktop"
+                "applications:thunderbird.desktop"
+                "applications:beepertexts.desktop"
+                "applications:com.github.th-ch.youtube-music.desktop"
+                "applications:org.wezfurlong.wezterm.desktop"
+                "applications:discord.desktop"
+
+              ];
+            };
+          }
           "org.kde.plasma.mediacontroller"
           "org.kde.plasma.systemtray"
           "org.kde.plasma.digitalclock"

@@ -1,3 +1,4 @@
+{ lib, ... }:
 {
   services.flatpak = {
     enable = true;
@@ -20,8 +21,5 @@
     ];
   };
   # Stop trying to update prior to network connection. This should be default behavior...
-  systemd.services."flatpak-managed-install".unitConfig = {
-    After = [ "network-online.target" ];
-    Wants = [ "network-online.target" ];
-  };
+  systemd.services."flatpak-managed-install".wantedBy = lib.mkForce [ ];
 }

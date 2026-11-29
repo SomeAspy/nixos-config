@@ -23,6 +23,7 @@
       gwenview
       plasma-browser-integration
       plasma-workspace-wallpapers
+      kunifiedpush
       # spectacle # Flameshot v14 STILL sucks
     ];
 

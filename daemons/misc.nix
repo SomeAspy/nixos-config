@@ -7,5 +7,8 @@
     # For pcmanfm-qt
     gvfs.enable = true;
     udisks2.enable = true;
+    bootvine.enable = true;
+
   };
+
 }

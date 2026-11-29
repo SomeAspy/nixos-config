@@ -13,6 +13,7 @@
       (lib.fileset.toList (lib.fileset.fileFilter (file: file.hasExt "nix") ./global))
       {
         home.stateVersion = "26.11";
+        home.enableNixpkgsReleaseCheck = false; # TEMP
         xdg.enable = true; # populates XDG variable names
       }
     ];
