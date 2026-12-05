@@ -1,4 +1,9 @@
 { pkgs, ... }: {
+  boot = {
+    blacklistedKernelModules = [
+      "i2c_i801" # logspam, irrelevant to thinkpads
+    ];
+  };
   hardware.graphics = {
     enable = true;
     extraPackages = with pkgs; [

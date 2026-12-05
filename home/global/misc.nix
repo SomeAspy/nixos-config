@@ -1,6 +1,6 @@
 { pkgs, ... }: {
   home.packages = with pkgs; [
-    psmisc
+
     croc
     fastfetch
     wget
@@ -9,10 +9,14 @@
     nerd-fonts.jetbrains-mono
     sbctl
     moor
+    python3
+
+    # List of things that should be in the default install of Nix but aren't
+    file
+    traceroute
     unzip
     zip
-    python3
-    file # This should be default install tbh
-    traceroute # See above comment. Probably applies to like half of these.
+    usbutils
+    psmisc
   ];
 }

@@ -24,6 +24,7 @@
       plasma-browser-integration
       plasma-workspace-wallpapers
       kunifiedpush
+      print-manager
       # spectacle # Flameshot v14 STILL sucks
     ];
 

@@ -4,7 +4,10 @@
     enable = true;
     workspace = {
       colorScheme = "BreezeDark";
-      lookAndFeel = "org.kde.breezedark.desktop";
+      splashScreen = {
+        engine = "none";
+        theme = "None";
+      };
     };
     kwin.effects = {
       shakeCursor.enable = false;
@@ -12,7 +15,13 @@
     };
     session.sessionRestore.restoreOpenApplicationsOnLogin = "startWithEmptySession";
     configFile = {
+      "baloofilerc"."Basic Settings"."Indexing-Enabled" = false;
       "plasmaparc"."General"."VolumeStep" = 1;
+      "krunnerrc"."General"."ActivateWhenTypingOnDesktop" = false;
+      "kdeglobals"."General" = {
+        "TerminalApplication" = "wezterm";
+        "TerminalService" = "org.wezfurlong.wezterm.desktop";
+      };
     };
   };
 }

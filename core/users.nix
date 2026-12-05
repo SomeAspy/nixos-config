@@ -1,4 +1,5 @@
 { pkgs, ... }: {
+  users.groups.plugdev = { }; # Stop logspam
   users.users."aiden" = {
     isNormalUser = true;
     description = "Aiden";
@@ -8,6 +9,7 @@
       "wheel"
       "tss" # TPM
       "dialout"
+      "plugdev"
     ];
   };
 }

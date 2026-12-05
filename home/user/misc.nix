@@ -2,10 +2,9 @@
   systemd.user.sessionVariables.SSH_AUTH_SOCK = "$XDG_RUNTIME_DIR/rbw/ssh-agent-socket";
   home.sessionVariables.SSH_AUTH_SOCK = "$XDG_RUNTIME_DIR/rbw/ssh-agent-socket";
   home.packages = with pkgs; [
-    syncplay
-    rbw # Root doesn't need access to my personal keys
-    prismlauncher
     pinentry-qt
+    syncplay
+    prismlauncher
     yt-dlp
     wezterm
     qalculate-qt
@@ -20,6 +19,7 @@
     rendercv
     kicad
     kdePackages.kolourpaint
+    (tesseract.override { enableLanguages = [ "eng" ]; })
 
     # Development
     nodejs
@@ -32,5 +32,7 @@
   ];
   programs = {
     direnv.enable = true;
+    rbw.enable = true;
+
   };
 }

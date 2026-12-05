@@ -7,6 +7,7 @@
   boot = {
     kernelPackages = pkgs.linuxPackages_latest;
     kernelModules = [ "tcp_bbr" ];
+    blacklistedKernelModules = [ ];
     kernel.sysctl = {
       # https://wiki.archlinux.org/title/Sysctl#Enable_BBR
       "net.ipv4.tcp_congestion_control" = "bbr";

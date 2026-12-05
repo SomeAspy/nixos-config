@@ -8,7 +8,8 @@
     gvfs.enable = true;
     udisks2.enable = true;
     bootvine.enable = true;
-
+    speechd.enable = false;
+    orca.enable = false;
   };
 
 }

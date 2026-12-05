@@ -4,7 +4,7 @@
     # Hosts file
     hosts = {
       "0.0.0.0" = [
-        "aistudio.google.com"
+        #        "aistudio.google.com"
         "gemini.google.com"
         "chatgpt.com"
       ];
@@ -43,7 +43,7 @@
     enable = true;
     settings = {
       Resolve = {
-        DNSOverTLS = "opportunity"; # Work blocks DoH agony
+        DNSOverTLS = "opportunistic"; # Work blocks DoH agony
         DNSSEC = "allow-downgrade"; # It is the year of our lord 2026 and some sites still don't have DNSSEC. (cough electron-vite.org)
         Domains = [ "~." ];
       };
