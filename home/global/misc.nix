@@ -4,7 +4,8 @@
     croc
     fastfetch
     wget
-    whois
+    whois # Apparently whois is falling out of use in favor of RDAP
+    rdap
     tldr
     nerd-fonts.jetbrains-mono
     sbctl

@@ -20,6 +20,7 @@
     kicad
     kdePackages.kolourpaint
     (tesseract.override { enableLanguages = [ "eng" ]; })
+    qbittorrent
 
     # Development
     nodejs
@@ -33,6 +34,5 @@
   programs = {
     direnv.enable = true;
     rbw.enable = true;
-
   };
 }
