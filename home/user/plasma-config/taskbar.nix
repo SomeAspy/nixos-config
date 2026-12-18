@@ -16,9 +16,9 @@
                 "applications:librewolf.desktop"
                 "applications:thunderbird.desktop"
                 "applications:beepertexts.desktop"
-                "applications:com.github.th-ch.youtube-music.desktop"
+                "applications:moe.kopuz.kopuz.desktop"
                 "applications:org.wezfurlong.wezterm.desktop"
-                "applications:discord.desktop"
+                "applications:com.discord.libdiscord.desktop"
 
               ];
             };

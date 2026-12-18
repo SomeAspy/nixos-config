@@ -26,6 +26,12 @@
       kunifiedpush
       print-manager
       # spectacle # Flameshot v14 STILL sucks
+
+      # Things ignored here
+      baloo
+      baloo-widgets
+      kinfocenter
+
     ];
 
     # Plasma 6 currently has non-optional packages that I think should be optional. Waiting for https://github.com/NixOS/nixpkgs/pull/529094 I guess

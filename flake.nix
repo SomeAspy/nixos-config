@@ -12,10 +12,10 @@
         home-manager.follows = "home-manager";
       };
     };
-    pear-desktop-nix = {
-      url = "github:h-banii/pear-desktop-nix";
-      inputs.nixpkgs.follows = "nixpkgs";
+    kopuz = {
+      url = "github:temidaradev/kopuz";
     };
+
     nix-flatpak.url = "github:gmodena/nix-flatpak/?ref=latest"; # This takes no input for nixpkgs
     nixcord = {
       url = "github:4evy/nixcord";

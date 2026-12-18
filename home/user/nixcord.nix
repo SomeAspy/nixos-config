@@ -1,4 +1,14 @@
+{ pkgs, ... }:
 {
+  # Don't drop a nuclear bomb on my cpu when someone sends an image (by gemini because this bit is way over my head)
+  home.packages = [
+    (pkgs.writeShellScriptBin "xdg-mime" ''
+      if [[ "$1" == "query" && "$2" == "default" && "$3" == x-scheme-handler/discord-* ]]; then
+        exit 0
+      fi
+      exec ${pkgs.xdg-utils}/bin/xdg-mime "$@"
+    '')
+  ];
   programs.nixcord = {
     enable = true;
     discord = {
@@ -21,6 +31,7 @@
               translate.enable = true;
               view-icons.enable = true;
               view-raw.enable = true;
+              show-timeout-duration = true;
 
               # I don't care for Discord's stupid shit.
               native-titlebar.enable = true;
