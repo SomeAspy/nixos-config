@@ -4,18 +4,15 @@
   home.packages = with pkgs; [
     pinentry-qt
     syncplay
-    prismlauncher
     yt-dlp
     wezterm
     qalculate-qt
     qimgv
     btop
-    r2modman
     obs-studio
-    audacity
     discordchatexporter-cli
     d2
-    onlyoffice-desktopeditors
+    libreoffice-qt
     rendercv
     kicad
     kdePackages.kolourpaint
@@ -28,7 +25,7 @@
     nixd
     clang-tools
     clang
-    platformio
+    # platformio # https://nixpk.gs/pr-tracker.html?pr=607168 see daemons/udev.nix
     nixfmt
   ];
   programs = {

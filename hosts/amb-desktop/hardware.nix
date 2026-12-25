@@ -12,14 +12,11 @@
       availableKernelModules = [
         "nvme"
         "xhci_pci"
-        "ahci"
         "usbhid"
       ];
       kernelModules = [ "amdgpu" ];
     };
     kernelModules = [ "kvm-amd" ];
-    extraModulePackages = [ ];
-    kernelParams = [ "amd_pstate=active" ];
   };
 
   fileSystems = {

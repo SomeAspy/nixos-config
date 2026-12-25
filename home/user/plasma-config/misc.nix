@@ -1,4 +1,6 @@
 {
+  xdg.configFile."systemd/user/kde-baloo.service".text = ""; # Baloo tries to start despite being explicitely disabled and coredumps literally tens of thousands of times
+
   programs.plasma = {
     overrideConfig = true;
     enable = true;

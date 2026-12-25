@@ -14,11 +14,15 @@
       "net.core.default_qdisc" = "fq";
       # Tailscale wants this
       "net.ipv4.ip_forward" = 1;
+      "net.ipv6.conf.all.forwarding" = 1;
       # https://wiki.archlinux.org/title/Sysctl#Enable_TCP_Fast_Open
       "net.ipv4.tcp_fastopen" = 3;
     };
     loader = {
-      systemd-boot.enable = lib.mkForce false; # Lanzaboote
+      systemd-boot = {
+        enable = lib.mkForce false; # Lanzaboote
+        consoleMode = "max";
+      };
       efi.canTouchEfiVariables = true;
       timeout = 0; # Surely I will not regret this when I have a problem
     };

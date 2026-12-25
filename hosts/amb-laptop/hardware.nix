@@ -10,22 +10,13 @@
         bypassWorkqueues = true;
       };
       availableKernelModules = [
+        "nvme"
         "xhci_pci"
         "thunderbolt"
-        "nvme"
-        "usb_storage"
-        "sd_mod"
       ];
       kernelModules = [ "xe" ];
     };
-    extraModulePackages = [ ];
     kernelModules = [ "kvm-intel" ];
-    kernelParams = [
-      #"i915.enable_guc=3"
-      # Fuck it, lets use Xe
-      "i915.force_probe=!9a49"
-      "xe.force_probe=9a49"
-    ];
   };
 
   fileSystems = {
@@ -70,5 +61,8 @@
   };
 
   nixpkgs.hostPlatform = "x86_64-linux";
-  hardware.cpu.intel.updateMicrocode = true;
+  hardware.cpu.intel = {
+    npu.enable = true;
+    updateMicrocode = true;
+  };
 }

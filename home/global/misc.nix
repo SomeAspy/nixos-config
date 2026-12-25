@@ -1,11 +1,7 @@
 { pkgs, ... }: {
   home.packages = with pkgs; [
-
     croc
     fastfetch
-    wget
-    whois # Apparently whois is falling out of use in favor of RDAP
-    rdap
     tldr
     nerd-fonts.jetbrains-mono
     sbctl
@@ -19,5 +15,8 @@
     zip
     usbutils
     psmisc
+    wget
+    whois # Apparently whois is falling out of use in favor of RDAP
+    rdap
   ];
 }

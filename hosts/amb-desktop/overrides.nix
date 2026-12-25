@@ -1,8 +1,4 @@
 { pkgs, ... }: {
-  hardware.graphics = {
-    enable = true;
-    # Allegedly, graphics just works.
-  };
   programs.steam = {
     protontricks.enable = true;
     extraCompatPackages = with pkgs; [
@@ -23,6 +19,8 @@
     # Games for gaming desktop
     home.packages = with pkgs; [
       vintagestory
+      prismlauncher
+      r2modman
     ];
   };
 }

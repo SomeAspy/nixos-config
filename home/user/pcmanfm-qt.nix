@@ -10,7 +10,7 @@ let
       BigIconSize = 96;
     };
     System = {
-      Terminal = "wezterm"; # TODO: Fix this, it just opens the terminal without opening the specific directory
+      Terminal = "wezterm start --cwd"; # TODO: Fix this, it just opens the terminal without opening the specific directory
     };
     Volume = {
       MountOnStartup = false;

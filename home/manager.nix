@@ -1,26 +1,31 @@
 {
   inputs,
   lib,
+  pkgs,
   ...
 }:
 {
   home-manager = {
+
     extraSpecialArgs = { inherit inputs; };
     useGlobalPkgs = true;
     useUserPackages = true;
     backupFileExtension = "old";
-    sharedModules = lib.flatten [
+    sharedModules =
       (lib.fileset.toList (lib.fileset.fileFilter (file: file.hasExt "nix") ./global))
-      {
-        home.stateVersion = "26.11";
-        home.enableNixpkgsReleaseCheck = false; # TEMP
-        xdg.enable = true; # populates XDG variable names
-      }
-    ];
+      ++ [
+        {
+          home.stateVersion = "26.11";
+          xdg = {
+            enable = true; # populates XDG variable names
+
+          };
+        }
+      ];
     users = {
       "aiden" = {
-        imports = lib.flatten [
-          (lib.fileset.toList (lib.fileset.fileFilter (file: file.hasExt "nix") ./user))
+
+        imports = (lib.fileset.toList (lib.fileset.fileFilter (file: file.hasExt "nix") ./user)) ++ [
           inputs.plasma-manager.homeModules.plasma-manager
           inputs.nixcord.homeModules.nixcord
         ];

@@ -1,7 +1,7 @@
 { inputs, ... }:
 {
   nix = {
-
+    optimise.automatic = true;
     nixPath = [ "nixpkgs=${inputs.nixpkgs}" ];
     settings = {
       trusted-users = [
@@ -9,7 +9,6 @@
         "aiden"
       ];
       abort-on-warn = true;
-      auto-optimise-store = true;
       experimental-features = [
         "nix-command"
         "flakes"
@@ -29,7 +28,10 @@
   nixpkgs.config = {
     allowUnfree = true;
   };
-  environment.sessionVariables.NIXOS_OZONE_WL = "1"; # I hate electron so much
+  environment.sessionVariables = {
+    NIXOS_OZONE_WL = "1"; # I hate electron so much
+    GTK_USE_PORTAL = "1"; # See above comment
+  };
 
   # This should "never" change
   system.stateVersion = "26.11";

@@ -12,9 +12,6 @@
         home-manager.follows = "home-manager";
       };
     };
-    kopuz = {
-      url = "github:temidaradev/kopuz";
-    };
 
     nix-flatpak.url = "github:gmodena/nix-flatpak/?ref=latest"; # This takes no input for nixpkgs
     nixcord = {

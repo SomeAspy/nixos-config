@@ -23,6 +23,7 @@
   };
 
   hardware = {
+    graphics.enable = true;
     # Firmware
     enableRedistributableFirmware = true;
     # Bluetooth my beloved

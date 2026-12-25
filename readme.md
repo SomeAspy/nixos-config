@@ -10,6 +10,11 @@ I HATE KDE CONFIGS
 HOLY FUCK ITS SO BAD
 THEIR CONFIG FILES ARE ENTIRELY NONSENSICAL
 
+## Built for:
+
+- ThinkPad X1 Carbon Gen 13
+- AMD Ryzen + 9070XT Desktop
+
 # Amazing Q&A section
 
 ## Q: why dont you use KiTTY?
@@ -39,7 +44,3 @@ THEIR CONFIG FILES ARE ENTIRELY NONSENSICAL
 ## Q: Why are you modifying hardware-configuration.nix?!?!
 
 - A: Just don't blindly use `nix-generate-config` lol
-
-## Q: Why are you using Xe on 11th gen intel?
-
-- A: "Experimental" is good enough for me
