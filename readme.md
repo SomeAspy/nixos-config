@@ -32,6 +32,7 @@ THEIR CONFIG FILES ARE ENTIRELY NONSENSICAL
 ## Q: ew flatpak
 
 - A: "org.vinegarhq.Sober" [Life is roblox](https://www.youtube.com/shorts/0uC0XiXNs0s)
+- A²: "moe.kopuz.kopuz" doesn't have a reliable nix cache. I'd prefer not to compile it locally on my laptop.
 
 ## Q: Your commit messages are ass
 

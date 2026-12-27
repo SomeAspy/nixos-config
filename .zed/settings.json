@@ -1,0 +1,16 @@
+{
+	"lsp": {
+		"json-language-server": {
+			"settings": {
+				"json": {
+					"schemas": [
+						{
+							"fileMatch": ["home/user/zed-editor/settings.jsonc"],
+							"url": "zed://schemas/settings"
+						}
+					]
+				}
+			}
+		}
+	}
+}

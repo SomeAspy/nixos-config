@@ -10,11 +10,11 @@
     LIBVA_DRIVER_NAME = "iHD";
   };
   security.pam.services = {
-    sudo.fprintAuth = true;
-    polkit-1.fprintAuth = true;
+    #sudo.fprintAuth = true;
+    #polkit-1.fprintAuth = true;
   };
   services = {
-    fprintd.enable = true;
+    #fprintd.enable = true;
     keyd.keyboards.default.ids = [
       "0001:0001:09b4e68d"
     ];

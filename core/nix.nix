@@ -10,18 +10,17 @@
       ];
       abort-on-warn = true;
       experimental-features = [
+        # https://nix.dev/manual/nix/2.35/development/experimental-features
         "nix-command"
         "flakes"
       ];
       substituters = [
         "https://cache.nixos.org"
         "https://nix-community.cachix.org"
-        "https://kopuz.cachix.org"
       ];
       trusted-public-keys = [
         "cache.nixos.org-1:6NCHdD59X431o0gWypbMrAURkbJ16ZPMQFGspcDShjY="
         "nix-community.cachix.org-1:mB9FSh9qf2dCimDSUo8Zy7bkq5CX+/rkCWyvRCYg3Fs="
-        "kopuz.cachix.org-1:J2X3AnAYhKTJW5S3aCLoA1ckonQXVNZMQvhZA0YAufw="
       ];
     };
   };
@@ -35,4 +34,14 @@
 
   # This should "never" change
   system.stateVersion = "26.11";
+
+  # Use ramdisk for scratch
+  fileSystems."/nix/var/nix/builds" = {
+    device = "tmpfs";
+    fsType = "tmpfs";
+    options = [
+      "size=50%"
+      "mode=0755"
+    ];
+  };
 }

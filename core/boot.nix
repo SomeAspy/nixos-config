@@ -5,7 +5,7 @@
 }:
 {
   boot = {
-    kernelPackages = pkgs.linuxPackages_latest;
+    kernelPackages = pkgs.linuxPackages_7_3; # _latest; Kernel regression for my specific machine :godo:
     kernelModules = [ "tcp_bbr" ];
     blacklistedKernelModules = [ ];
     kernel.sysctl = {
@@ -18,6 +18,8 @@
       # https://wiki.archlinux.org/title/Sysctl#Enable_TCP_Fast_Open
       "net.ipv4.tcp_fastopen" = 3;
     };
+    # /tmp is RAM
+    tmp.useTmpfs = true;
     loader = {
       systemd-boot = {
         enable = lib.mkForce false; # Lanzaboote

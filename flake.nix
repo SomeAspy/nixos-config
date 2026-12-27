@@ -1,10 +1,20 @@
 {
   inputs = {
-    nixpkgs.url = "github:NixOS/nixpkgs/nixos-unstable";
+    #keep-sorted start block=yes
     home-manager = {
       url = "github:nix-community/home-manager";
       inputs.nixpkgs.follows = "nixpkgs";
     };
+    lanzaboote = {
+      url = "github:nix-community/lanzaboote";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
+    nix-flatpak.url = "github:gmodena/nix-flatpak"; # This takes no input for nixpkgs
+    nixcord = {
+      url = "github:4evy/nixcord";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
+    nixpkgs.url = "github:NixOS/nixpkgs/nixos-unstable";
     plasma-manager = {
       url = "github:nix-community/plasma-manager";
       inputs = {
@@ -12,17 +22,9 @@
         home-manager.follows = "home-manager";
       };
     };
-
-    nix-flatpak.url = "github:gmodena/nix-flatpak/?ref=latest"; # This takes no input for nixpkgs
-    nixcord = {
-      url = "github:4evy/nixcord";
-      inputs.nixpkgs.follows = "nixpkgs";
-    };
-    lanzaboote = {
-      url = "github:nix-community/lanzaboote";
-      inputs.nixpkgs.follows = "nixpkgs";
-    };
+    #keep-sorted end
   };
+
   outputs =
     inputs:
     let
@@ -35,7 +37,6 @@
             ./hosts/${hostname}/hardware.nix
             ./hosts/${hostname}/overrides.nix
             inputs.home-manager.nixosModules.home-manager
-            inputs.nix-flatpak.nixosModules.nix-flatpak
             inputs.lanzaboote.nixosModules.lanzaboote
           ];
         };

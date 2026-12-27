@@ -1,5 +1,6 @@
 {
   services.tailscale = {
+    useRoutingFeatures = "client";
     enable = true;
     extraSetFlags = [
       "--operator=aiden"

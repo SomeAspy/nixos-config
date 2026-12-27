@@ -18,9 +18,11 @@
     };
     # Games for gaming desktop
     home.packages = with pkgs; [
-      vintagestory
+      # keep-sorted start
       prismlauncher
       r2modman
+      vintagestory
+      # keep-sorted end
     ];
   };
 }

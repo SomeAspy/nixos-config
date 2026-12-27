@@ -2,31 +2,50 @@
   systemd.user.sessionVariables.SSH_AUTH_SOCK = "$XDG_RUNTIME_DIR/rbw/ssh-agent-socket";
   home.sessionVariables.SSH_AUTH_SOCK = "$XDG_RUNTIME_DIR/rbw/ssh-agent-socket";
   home.packages = with pkgs; [
-    pinentry-qt
-    syncplay
-    yt-dlp
-    wezterm
-    qalculate-qt
-    qimgv
-    btop
-    obs-studio
-    discordchatexporter-cli
-    d2
-    libreoffice-qt
-    rendercv
-    kicad
-    kdePackages.kolourpaint
+    # keep-sorted start
     (tesseract.override { enableLanguages = [ "eng" ]; })
-    qbittorrent
-
-    # Development
-    nodejs
-    pnpm
-    nixd
-    clang-tools
+    biome
+    btop
     clang
-    # platformio # https://nixpk.gs/pr-tracker.html?pr=607168 see daemons/udev.nix
+    clang-tools
+    croc
+    d2
+    discordchatexporter-cli
+    fastfetch
+    file
+    kdePackages.kolourpaint
+    keep-sorted
+    kicad
+    moor
+    nerd-fonts.jetbrains-mono
+    nixd
     nixfmt
+    nodejs
+    obs-studio
+    pinentry-qt
+    pnpm
+    psmisc
+    python3
+    qalculate-qt
+    qbittorrent
+    qimgv
+    rdap
+    rendercv
+    sbctl
+    syncplay
+    tldr
+    traceroute
+    unzip
+    usbutils
+    wezterm
+    wget
+    whois # Apparently whois is falling out of use in favor of RDAP
+    yt-dlp
+    zip
+    # platformio # https://nixpk.gs/pr-tracker.html?pr=607168 see daemons/udev.nix
+    # libreoffice-qt # As needed I guess. Can miss Hydra a lot.
+
+    # keep-sorted end
   ];
   programs = {
     direnv.enable = true;

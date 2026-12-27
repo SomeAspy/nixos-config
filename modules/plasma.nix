@@ -10,30 +10,32 @@
   };
   environment = {
     plasma6.excludePackages = with pkgs.kdePackages; [
-      discover # flatpak store gui
+      # keep-sorted start
       ark # compression gui
+      discover # flatpak store gui
+      dolphin
+      elisa # Music player
+      gwenview
       kate # IDE
-      okular # Document viewer
       khelpcenter
       konsole
-      qrca # QR maker/reader - I'm pretty sure the only place this is even used is for sharing wifi passwords
-      elisa # Music player
       krdp # RDP is for losers
-      dolphin
-      gwenview
+      kunifiedpush
+      okular # Document viewer
       plasma-browser-integration
       plasma-workspace-wallpapers
-      kunifiedpush
       print-manager
+      qrca # QR maker/reader - I'm pretty sure the only place this is even used is for sharing wifi passwords
       # spectacle # Flameshot v14 STILL sucks
+      # keep-sorted end
 
       # Things ignored here
+      #  # Plasma 6 currently has non-optional packages that I think should be optional. Waiting for https://github.com/NixOS/nixpkgs/pull/529094 I guess
       baloo
       baloo-widgets
       kinfocenter
 
     ];
 
-    # Plasma 6 currently has non-optional packages that I think should be optional. Waiting for https://github.com/NixOS/nixpkgs/pull/529094 I guess
   };
 }

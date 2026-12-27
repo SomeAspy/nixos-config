@@ -14,30 +14,29 @@
     discord.phoenix = {
       enable = true;
       clientMod = "sunbird";
-
     };
     config.plugins.sunbird = {
-      # Quality of life
+      # keep-sorted start
       blur-nsfw.enable = true;
       call-timer.enable = true;
       disable-call-idle.enable = true;
       gif-paste.enable = true;
+      image-zoom.enable = true;
       message-logger.enable = true;
-      no-f1.enable = true;
-      platform-indicators.enable = true;
-      reviewdb.enable = true;
-      translate.enable = true;
-      view-icons.enable = true;
-      view-raw.enable = true;
-      show-timeout-duration.enable = true;
-
-      # I don't care for Discord's stupid shit.
       native-titlebar.enable = true;
       no-ads.enable = true;
       no-animations.enable = true;
+      no-f1.enable = true;
       no-profile-themes.enable = true;
       no-telemetry.enable = true;
+      platform-indicators.enable = true;
+      reviewdb.enable = true;
+      server-details.enable = true;
+      show-timeout-duration.enable = true;
+      translate.enable = true;
+      view-icons.enable = true;
+      view-raw.enable = true;
+      # keep-sorted end
     };
-
   };
 }

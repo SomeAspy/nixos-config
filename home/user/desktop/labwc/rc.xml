@@ -1,8 +1,0 @@
-<?xml version="1.0" ?>
-<labwc_config>
-    <core>
-      <adaptiveSync>yes</adaptiveSync>
-      <hdr>yes</hdr>
-      <reuseOutputMode>yes</reuseOutputMode>
-    </core>
-</labwc_config>

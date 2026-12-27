@@ -1,147 +1,111 @@
 {
-  "format_on_save": "on",
-  "session": {
-    "trust_all_worktrees": true
-  },
-  "cli_default_open_behavior": "new_window",
-  "telemetry": {
-    "diagnostics": false,
-    "metrics": false,
-    "anthropic_retention": false
-  },
-  "disable_ai": true,
-  "autosave": "on_focus_change",
-  "code_actions_on_format": {
-    "source.organizeImports.biome": true,
-    "source.fixAll.biome": true
-  },
-  "scrollbar": {
-    "git_diff": true
-  },
-  "git_panel": {
-    "tree_view": true,
-    "collapse_untracked_diff": false,
-    "status_style": "icon",
-    "dock": "left"
-  },
-  "git": {
-    "blame": {
-      "show_avatar": true
-    },
-    "inline_blame": {
-      "show_commit_summary": true
-    }
-  },
-  "languages": {
-    "JavaScript": {
-      "formatter": {
-        "language_server": {
-          "name": "biome"
-        }
-      }
-    },
-    "JSX": {
-      "formatter": {
-        "language_server": {
-          "name": "biome"
-        }
-      }
-    },
-    "TypeScript": {
-      "formatter": {
-        "language_server": {
-          "name": "biome"
-        }
-      }
-    },
-    "TSX": {
-      "formatter": {
-        "language_server": {
-          "name": "biome"
-        }
-      }
-    },
-    "JSON": {
-      "formatter": {
-        "language_server": {
-          "name": "biome"
-        }
-      }
-    },
-    "JSONC": {
-      "formatter": {
-        "language_server": {
-          "name": "biome"
-        }
-      }
-    },
-    "Nix": {
-      "language_servers": [
-        "nixd",
-        "!nil"
-      ],
-      "formatter": {
-        "external": {
-          "command": "nixfmt"
-        }
-      }
-    }
-  },
-  "lsp": {
-    "biome": {
-      "settings": {
-        "require_config_file": true
-      }
-    },
-    "nixd": {},
-    "clangd": {
-      "binary": {
-        "arguments": [
-          "--query-driver=**",
-          "--background-index",
-          "--clang-tidy"
-        ]
-      }
-    }
-  },
-  "use_system_path_prompts": true,
-  "buffer_line_height": "comfortable",
-  "buffer_font_family": "JetBrainsMono Nerd Font",
-  "text_rendering_mode": "platform_default",
-  "restore_on_startup": "last_session",
-  "redact_private_values": false,
-  "project_panel": {
-    "folder_indicator": "icon",
-    "indent_guides": {
-      "show": "always"
-    },
-    "entry_spacing": "standard",
-    "hide_gitignore": false,
-    "dock": "left",
-    "file_icons": true
-  },
-  "icon_theme": "VSCode Icons for Zed (Dark Official Icons)",
-  "ui_font_size": 14,
-  "buffer_font_size": 14.0,
-  "theme": "Ayu Dark",
-  "title_bar": {
-    "show_sign_in": false
-  },
-  "collaboration_panel": {
-    "button": false
-  },
-  "chat_panel": {
-    "button": "never"
-  },
-  "agent": {
-    "button": false
-  },
-  "outline_panel": {
-    "button": false
-  },
-  "auto_install_extensions": {
-    "biome": true,
-    "d2": true,
-    "nix": true
-  }
+	// keep-sorted start block=yes
+	"agent": {
+		"button": false
+	},
+	"auto_install_extensions": {
+		"biome": true,
+		"d2": true,
+		"nix": true,
+		"vs-code-icons": true
+	},
+	"autosave": "on_focus_change",
+	"buffer_font_family": "JetBrainsMono Nerd Font",
+	"buffer_font_size": 14.0,
+	"buffer_line_height": "comfortable",
+	"cli_default_open_behavior": "new_window",
+	"code_actions_on_format": {
+		"source.organizeImports.biome": true,
+		"source.fixAll.biome": true
+	},
+	"collaboration_panel": {
+		"button": false
+	},
+	"disable_ai": true,
+	"format_on_save": "on",
+	// Default settings for all files not explicitely defined
+	"formatter": [
+		{
+			"language_server": {
+				"name": "biome"
+			}
+		},
+		{
+			"external": {
+				"command": "keep-sorted",
+				"arguments": ["-"]
+			}
+		}
+	],
+	"git": {
+		"blame": {
+			"show_avatar": true
+		},
+		"inline_blame": {
+			"show_commit_summary": true
+		}
+	},
+	"git_panel": {
+		"tree_view": true,
+		"collapse_untracked_diff": false,
+		"status_style": "icon",
+		"dock": "left"
+	},
+	"icon_theme": "VSCode Icons for Zed (Dark)",
+	"languages": {
+		"Nix": {
+			"language_servers": ["nixd", "!nil"],
+			"formatter": [
+				{ "external": { "command": "nixfmt" } },
+				{ "external": { "command": "keep-sorted", "arguments": ["-"] } }
+			]
+		}
+	},
+	"lsp": {
+		"biome": {
+			"settings": {
+				"require_config_file": true
+			}
+		},
+		"nixd": {},
+		"clangd": {
+			"binary": {
+				"arguments": ["--query-driver=**", "--background-index", "--clang-tidy"]
+			}
+		}
+	},
+	"outline_panel": {
+		"button": false
+	},
+	"project_panel": {
+		"folder_indicator": "icon",
+		"indent_guides": {
+			"show": "always"
+		},
+		"entry_spacing": "standard",
+		"hide_gitignore": false,
+		"dock": "left",
+		"file_icons": true
+	},
+	"redact_private_values": false,
+	"restore_on_startup": "last_session",
+	"scrollbar": {
+		"git_diff": true
+	},
+	"session": {
+		"trust_all_worktrees": true
+	},
+	"telemetry": {
+		"diagnostics": false,
+		"metrics": false,
+		"anthropic_retention": false
+	},
+	"text_rendering_mode": "platform_default",
+	"theme": "Ayu Dark",
+	"title_bar": {
+		"show_sign_in": false
+	},
+	"ui_font_size": 14,
+	"use_system_path_prompts": true
+	// keep-sorted end
 }
