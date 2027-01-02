@@ -11,6 +11,7 @@
       };
     };
     uninstallUnmanaged = true;
+    uninstallUnused = true;
     packages = [
       "org.vinegarhq.Sober" # Life is roblox https://www.youtube.com/shorts/0uC0XiXNs0s
       "moe.kopuz.kopuz" # Cache for kopuz isn't reliable

@@ -12,6 +12,7 @@
     d2
     discordchatexporter-cli
     fastfetch
+    fdupes
     file
     kdePackages.kolourpaint
     keep-sorted
@@ -42,6 +43,7 @@
     whois # Apparently whois is falling out of use in favor of RDAP
     yt-dlp
     zip
+    jq
     # platformio # https://nixpk.gs/pr-tracker.html?pr=607168 see daemons/udev.nix
     # libreoffice-qt # As needed I guess. Can miss Hydra a lot.
 

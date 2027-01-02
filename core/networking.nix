@@ -1,7 +1,6 @@
 {
   networking = {
     modemmanager.enable = false;
-    # Hosts file
     hosts = {
       "0.0.0.0" = [
         "aistudio.google.com"

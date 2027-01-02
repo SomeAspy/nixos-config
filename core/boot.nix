@@ -5,7 +5,7 @@
 }:
 {
   boot = {
-    kernelPackages = pkgs.linuxPackages_7_3; # _latest; Kernel regression for my specific machine :godo:
+    kernelPackages = pkgs.linuxPackages_7_3;
     kernelModules = [ "tcp_bbr" ];
     blacklistedKernelModules = [ ];
     kernel.sysctl = {

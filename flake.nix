@@ -13,6 +13,7 @@
     nixcord = {
       url = "github:4evy/nixcord";
       inputs.nixpkgs.follows = "nixpkgs";
+      inputs.home-manager.follows = "home-manager";
     };
     nixpkgs.url = "github:NixOS/nixpkgs/nixos-unstable";
     plasma-manager = {
